@@ -7,17 +7,15 @@ services:
       target: development
     image: ffc-pay-file-receiver-development
     container_name: ffc-pay-file-receiver-development
-    ports:
-      - "9254:9229"
     volumes:
       - ./app:/home/node/app
-      - ./package.json:/home/node/package.json
+      - ./package.json:/home/node/package.json:ro
 
   ffc-pay-file-receiver-azurite:
     volumes:
       - azurite_data:/data
     ports:
-      - "10074:10000"
+      - "127.0.0.1:10074:10000"
 
 volumes:
   azurite_data:
