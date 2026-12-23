@@ -8,7 +8,7 @@ services:
     image: ffc-pay-file-receiver-development
     container_name: ffc-pay-file-receiver-development
     ports:
-      - "127.0.0.1:3011:3011"
+      - "127.0.0.1:3006:3006"
     volumes:
       - ./app:/home/node/app
       - ./package.json:/home/node/package.json:ro
