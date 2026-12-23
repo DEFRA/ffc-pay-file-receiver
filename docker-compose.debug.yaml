@@ -1,3 +1,0 @@
-services:
-  ffc-pay-file-receiver:
-    command: npm run start:debug
